@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/hello-and-welcome/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/hello-and-welcome/","tags":["gardenEntry"],"created":"2026-12-14T16:46:36.547-06:00","updated":"2026-12-14T17:27:05.289-06:00","dg-note-properties":{}}
 ---
 
 Hello! This is my own little digital garden on pretty much all of my characters and their universes I've stuck them into. This garden was inspired by my friend [Yurushi](https://x.com/JelLaborat0ry), and the guide I used was from them as well!
